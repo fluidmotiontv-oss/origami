@@ -1,0 +1,6 @@
+{
+  "name": "Waterbomb Tessellation: Deployable Mechanism Framework",
+  "description": "Origami engineering design framework and 3D kinematic simulator for deployable waterbomb tessellations with material mechanics, tendon/pneumatic actuation, and FEA stress validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
